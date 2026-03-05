@@ -1,5 +1,8 @@
 # Create a Calulator Program
 # We Have to push the Data In Online Cloud Repos - > GITHUB
+# Work Flow _  Working Directory
+            #    git Add file Name |
+            # _ Staging Area  Then you Will Do Commit to Save the Changes
 def Add(A,B):
     return  A + B
 def Sub(A,B):
